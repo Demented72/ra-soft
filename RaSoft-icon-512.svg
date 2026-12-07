@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ra Soft">
+  <rect x="18" y="18" width="476" height="476" rx="99" fill="#182433" stroke="#395469" stroke-width="8"/>
+  <path fill="#a4eddb" fill-rule="evenodd" d="M126 142h63c43 0 67 19 67 56 0 24-12 42-35 51l44 79h-38l-38-72h-29v72h-34zm34 28v58h27c24 0 36-11 36-30 0-19-11-28-36-28zm132 47c21-17 42-25 66-25 39 0 63 21 63 57v79h-29l-3-15c-10 12-25 18-43 18-32 0-51-17-51-42 0-29 26-45 67-45h26v-2c0-15-11-24-30-24-16 0-30 6-48 18zm96 48h-24c-25 0-37 7-37 21 0 12 9 19 24 19 20 0 37-12 37-31z"/>
+  <path d="M223 392h67" fill="none" stroke="#50b4ad" stroke-width="15" stroke-linecap="round"/>
+</svg>
